@@ -1,0 +1,11 @@
+# Ignorar el entorno virtual (muy pesado)
+venv/
+
+# Ignorar instaladores locales
+*.whl
+
+# Ignorar el modelo entrenado
+modelo_polo.xml
+
+# Ignorar fotos personales si no quieres que sean públicas
+data/
